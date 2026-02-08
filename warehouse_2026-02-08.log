@@ -1,0 +1,21 @@
+{"time":"2026-02-08T22:34:38.573656718+07:00","level":"INFO","msg":"Kafka Fetcher Online","topic":"warehouse-stock"}
+{"time":"2026-02-08T22:54:01.179603495+07:00","level":"INFO","msg":"*** Error in Fyne call thread, this should have been called in fyne.Do[AndWait] ***"}
+{"time":"2026-02-08T22:54:01.179680945+07:00","level":"INFO","msg":"  From: /home/user/Documents/goKafka/main.go:219"}
+{"time":"2026-02-08T22:54:01.181808732+07:00","level":"INFO","msg":"*** Error in Fyne call thread, this should have been called in fyne.Do[AndWait] ***"}
+{"time":"2026-02-08T22:54:01.181863555+07:00","level":"INFO","msg":"  From: /home/user/Documents/goKafka/main.go:219"}
+{"time":"2026-02-08T22:54:01.181959463+07:00","level":"INFO","msg":"*** Error in Fyne call thread, this should have been called in fyne.Do[AndWait] ***"}
+{"time":"2026-02-08T22:54:01.182002428+07:00","level":"INFO","msg":"  From: /home/user/Documents/goKafka/main.go:219"}
+{"time":"2026-02-08T22:54:01.182103782+07:00","level":"INFO","msg":"*** Error in Fyne call thread, this should have been called in fyne.Do[AndWait] ***"}
+{"time":"2026-02-08T22:54:01.182142578+07:00","level":"INFO","msg":"  From: /home/user/Documents/goKafka/main.go:219"}
+{"time":"2026-02-08T22:54:01.182377556+07:00","level":"INFO","msg":"*** Error in Fyne call thread, this should have been called in fyne.Do[AndWait] ***"}
+{"time":"2026-02-08T22:54:01.182414415+07:00","level":"INFO","msg":"  From: /home/user/Documents/goKafka/main.go:220"}
+{"time":"2026-02-08T22:54:01.182509866+07:00","level":"INFO","msg":"*** Error in Fyne call thread, this should have been called in fyne.Do[AndWait] ***"}
+{"time":"2026-02-08T22:54:01.182543584+07:00","level":"INFO","msg":"  From: /home/user/Documents/goKafka/main.go:220"}
+{"time":"2026-02-08T22:54:01.182637122+07:00","level":"INFO","msg":"*** Error in Fyne call thread, this should have been called in fyne.Do[AndWait] ***"}
+{"time":"2026-02-08T22:54:01.182666704+07:00","level":"INFO","msg":"  From: /home/user/Documents/goKafka/main.go:220"}
+{"time":"2026-02-08T22:54:01.182755076+07:00","level":"INFO","msg":"*** Error in Fyne call thread, this should have been called in fyne.Do[AndWait] ***"}
+{"time":"2026-02-08T22:54:01.182785672+07:00","level":"INFO","msg":"  From: /home/user/Documents/goKafka/main.go:220"}
+{"time":"2026-02-08T22:54:01.182867212+07:00","level":"INFO","msg":"*** Error in Fyne call thread, this should have been called in fyne.Do[AndWait] ***"}
+{"time":"2026-02-08T22:54:01.182896243+07:00","level":"INFO","msg":"  From: /home/user/Documents/goKafka/main.go:220"}
+{"time":"2026-02-08T22:54:01.182988035+07:00","level":"INFO","msg":"*** Error in Fyne call thread, this should have been called in fyne.Do[AndWait] ***"}
+{"time":"2026-02-08T22:54:01.183011988+07:00","level":"INFO","msg":"  From: /home/user/Documents/goKafka/main.go:231"}
